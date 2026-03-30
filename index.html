@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gustavo Ribeiro — Web Developer</title>
+  <meta name="description" content="Portfolio of Gustavo Ribeiro, a web developer based in Canada.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header>
+    <a class="logo-link" href="#home">
+      <img src="images/logo.png" alt="Gustavo logo">
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn-contact" href="#contact">Contact <i class="fa-regular fa-paper-plane" style="margin-left:6px;"></i></a>
+  </header>
+
+  <main class="page">
+
+    <!-- ══ HOME ══ -->
+    <section id="home">
+      <div class="hero">
+        <div class="hero-bg"></div>
+
+        <div class="hero-content">
+          <span class="hero-tag">Open to opportunities</span>
+
+          <h1>
+            Hi, I'm <span class="highlight">Gustavo</span><br>
+            Web Developer
+          </h1>
+
+          <p class="hero-sub">
+            Student and developer passionate about building clean, functional web experiences.
+            Currently expanding my skills and network in Canada.
+          </p>
+
+          <p class="hero-location">
+            <i class="fa-solid fa-location-dot"></i>
+            Vancouver, Canada
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="#projects">View my work</a>
+            <a class="btn-secondary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero-orb"></div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ══ ABOUT ══ -->
+    <section id="about" class="section">
+      <p class="section-label reveal">Who I am</p>
+      <h2 class="section-title reveal">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-photo-wrap reveal">
+          <img src="images/homephoto.jpg" alt="Gustavo Ribeiro">
+        </div>
+
+        <div class="about-text">
+          <h2 class="reveal">Prazer, me chamo<br>Gustavo Ribeiro.</h2>
+          <p class="reveal">
+            Born and raised in Brazil, where I started my journey in technology — taking courses,
+            building projects, and discovering my passion for web development.
+          </p>
+          <p class="reveal">
+            Now based in Canada, I'm looking for opportunities to put my knowledge to the test,
+            grow my professional network, and contribute to meaningful projects.
+          </p>
+          <p class="reveal">
+            I work primarily with HTML, CSS, JavaScript and Python, and I'm always eager to
+            pick up new technologies along the way.
+          </p>
+          <div class="reveal">
+            <a class="btn-primary" href="#contact" style="margin-top:16px; display:inline-block;">
+              Let's connect
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ══ PROJECTS ══ -->
+    <section id="projects" class="section">
+      <p class="section-label reveal">What I've built</p>
+      <h2 class="section-title reveal">Projects</h2>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <img class="project-img" src="images/projectImage.png" alt="Photography Portfolio">
+          <div class="project-body">
+            <h3>Photography Portfolio</h3>
+            <p>A website I developed years ago when I worked as a photographer — my very first web project.</p>
+            <div class="project-links">
+              <a class="btn-ghost" href="https://github.com/GprGus/gustavofotografias.git" target="_blank">
+                <i class="fa-brands fa-github" style="margin-right:6px;"></i>GitHub
+              </a>
+              <a class="btn-filled" href="https://gprgus.github.io/gustavofotografias/" target="_blank">
+                Live demo <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left:6px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal">
+          <img class="project-img" src="images/fakeShop.png" alt="Fake Store">
+          <div class="project-body">
+            <h3>Fake Store</h3>
+            <p>A virtual store built using a public API, exploring dynamic product listing and cart interactions.</p>
+            <div class="project-links">
+              <a class="btn-ghost" href="https://github.com/GprGus/fakeStore.git" target="_blank">
+                <i class="fa-brands fa-github" style="margin-right:6px;"></i>GitHub
+              </a>
+              <a class="btn-filled" href="https://gprgus.github.io/fakeStore/" target="_blank">
+                Live demo <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left:6px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ══ SKILLS ══ -->
+    <section id="skills" class="section">
+      <p class="section-label reveal">What I know</p>
+      <h2 class="section-title reveal">Skills &amp; Experience</h2>
+
+      <!-- Tech grid -->
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <img src="images/svg/html.svg" alt="HTML5">
+          <p>HTML</p>
+        </div>
+        <div class="skill-card reveal">
+          <img src="images/svg/css.svg" alt="CSS3">
+          <p>CSS</p>
+        </div>
+        <div class="skill-card reveal">
+          <img src="images/svg/js.svg" alt="JavaScript">
+          <p>JavaScript</p>
+        </div>
+        <div class="skill-card reveal">
+          <img src="images/svg/py.svg" alt="Python">
+          <p>Python</p>
+        </div>
+        <div class="skill-card reveal">
+          <img src="images/svg/java.svg" alt="Java">
+          <p>Java</p>
+        </div>
+        <div class="skill-card reveal">
+          <img src="images/svg/git.svg" alt="Git">
+          <p>Git</p>
+        </div>
+        <div class="skill-card reveal">
+          <img src="images/svg/github.svg" alt="GitHub">
+          <p>GitHub</p>
+        </div>
+      </div>
+
+      <!-- Timeline -->
+      <p class="section-label reveal">Where I've been</p>
+      <h3 class="section-title reveal" style="font-size:1.8rem;">Work Journey</h3>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <p class="timeline-date">Nov 2025 — Present</p>
+          <h4>Implementation Technician</h4>
+          <p>LightSystem Software</p>
+        </div>
+        <div class="timeline-item reveal">
+          <p class="timeline-date">Jul 2024 — Oct 2025</p>
+          <h4>Support Technician</h4>
+          <p>LightSystem Software</p>
+        </div>
+        <div class="timeline-item reveal">
+          <p class="timeline-date">Feb 2021 — Oct 2022</p>
+          <h4>E-commerce Assistant</h4>
+          <p>Freelance / Independent</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ══ CONTACT ══ -->
+    <section id="contact" class="section">
+      <p class="section-label reveal">Say hello</p>
+      <h2 class="section-title reveal">Get in Touch</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h2>Let's work<br>together.</h2>
+          <p>Have a project in mind or just want to say hi? My inbox is always open. I'll do my best to get back to you!</p>
+
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:gpr.gus@icloud.com">
+              <i class="fa-regular fa-envelope"></i>
+              gpr.gus@icloud.com
+            </a>
+            <a class="contact-link" href="https://github.com/GprGus" target="_blank">
+              <i class="fa-brands fa-github"></i>
+              github.com/GprGus
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/gustavo-ribeiro-6a686a260/" target="_blank">
+              <i class="fa-brands fa-linkedin"></i>
+              LinkedIn
+            </a>
+            <a class="contact-link" href="https://www.instagram.com/guspereira04/" target="_blank">
+              <i class="fa-brands fa-instagram"></i>
+              @guspereira04
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            Send message <i class="fa-solid fa-paper-plane" style="margin-left:8px;"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <img src="images/logofooter.png" alt="Logo">
+
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/guspereira04/" target="_blank" title="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://github.com/GprGus" target="_blank" title="GitHub">
+        <i class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/gustavo-ribeiro-6a686a260/" target="_blank" title="LinkedIn">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="https://discordapp.com/users/JustColt#6639" target="_blank" title="Discord">
+        <i class="fa-brands fa-discord"></i>
+      </a>
+      <a href="https://stackoverflow.com/users/21268966/gustavo" target="_blank" title="Stack Overflow">
+        <i class="fa-brands fa-stack-overflow"></i>
+      </a>
+    </div>
+
+    <p class="footer-copy">© 2023 Gustavo Ribeiro. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
